@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اختبار حجة الوداع ورسالة عمر بن الخطاب</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    min-height:100vh;
+    color:#fff;
+    padding:30px 15px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#cbd5e1;
+}
+
+.question{
+    background:#1e293b;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.question h3{
+    margin-bottom:15px;
+    line-height:1.8;
+}
+
+.question label{
+    display:block;
+    background:#334155;
+    margin:10px 0;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.question label:hover{
+    background:#475569;
+}
+
+input[type="radio"]{
+    margin-left:10px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#0ea5e9;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0284c7;
+}
+
+#result{
+    margin-top:25px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.success{
+    color:#22c55e;
+}
+
+.fail{
+    color:#ef4444;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>📚 اختبار حجة الوداع ورسالة عمر بن الخطاب</h1>
+<p>أجب عن جميع الأسئلة ثم اضغط على عرض النتيجة</p>
+</div>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1- متى وأين ألقى النبي ﷺ خطبة حجة الوداع؟</h3>
+
+<label><input type="radio" name="q1" value="correct"> التاسع من ذي الحجة بعرفات</label>
+<label><input type="radio" name="q1" value="wrong"> الثامن من ذي الحجة بمكة</label>
+<label><input type="radio" name="q1" value="wrong"> يوم النحر بمنى</label>
+<label><input type="radio" name="q1" value="wrong"> السابع من ذي الحجة بعرفات</label>
+</div>
+
+<div class="question">
+<h3>2- من القضايا الكبرى التي قررها النبي ﷺ في الخطبة؟</h3>
+
+<label><input type="radio" name="q2" value="correct"> حرمة الدماء والأموال</label>
+<label><input type="radio" name="q2" value="wrong"> تنظيم التجارة فقط</label>
+<label><input type="radio" name="q2" value="wrong"> زيادة الضرائب</label>
+<label><input type="radio" name="q2" value="wrong"> إنشاء الدواوين</label>
+</div>
+
+<div class="question">
+<h3>3- ما العاطفة التي سيطرت على النبي ﷺ أثناء الخطبة؟</h3>
+
+<label><input type="radio" name="q3" value="correct"> الإحساس بدنو الأجل والحرص على الأمة</label>
+<label><input type="radio" name="q3" value="wrong"> الغضب من المشركين</label>
+<label><input type="radio" name="q3" value="wrong"> الحزن على التجارة</label>
+<label><input type="radio" name="q3" value="wrong"> الفرح بالغنائم</label>
+</div>
+
+<div class="question">
+<h3>4- لماذا استخدم النبي ﷺ نداء "أيها الناس"؟</h3>
+
+<label><input type="radio" name="q4" value="correct"> للشمولية وعموم الرسالة</label>
+<label><input type="radio" name="q4" value="wrong"> لأنه يخاطب أهل مكة فقط</label>
+<label><input type="radio" name="q4" value="wrong"> لأنه يخاطب الصحابة فقط</label>
+<label><input type="radio" name="q4" value="wrong"> لأنه يخاطب التجار فقط</label>
+</div>
+
+<div class="question">
+<h3>5- كيف جسد النبي ﷺ تطبيق التشريع عمليًا؟</h3>
+
+<label><input type="radio" name="q5" value="correct"> بدأ بنفسه وأهل بيته</label>
+<label><input type="radio" name="q5" value="wrong"> ألزم القبائل فقط</label>
+<label><input type="radio" name="q5" value="wrong"> كتب رسالة للملوك</label>
+<label><input type="radio" name="q5" value="wrong"> أرسل الجيوش</label>
+</div>
+
+<div class="question">
+<h3>6- ما سبب كتابة عمر بن الخطاب رسالته لأبي موسى الأشعري؟</h3>
+
+<label><input type="radio" name="q6" value="correct"> خوفه من زلل القاضي</label>
+<label><input type="radio" name="q6" value="wrong"> زيادة الرواتب</label>
+<label><input type="radio" name="q6" value="wrong"> تنظيم الجيش</label>
+<label><input type="radio" name="q6" value="wrong"> جمع الزكاة</label>
+</div>
+
+<div class="question">
+<h3>7- ما القاعدة الأساسية للإثبات في الرسالة؟</h3>
+
+<label><input type="radio" name="q7" value="correct"> البينة على من ادعى واليمين على من أنكر</label>
+<label><input type="radio" name="q7" value="wrong"> الاعتراف فقط</label>
+<label><input type="radio" name="q7" value="wrong"> شهادة القاضي</label>
+<label><input type="radio" name="q7" value="wrong"> رأي الأغلبية</label>
+</div>
+
+<div class="question">
+<h3>8- ما موقف الرسالة من رجوع القاضي عن حكمه؟</h3>
+
+<label><input type="radio" name="q8" value="correct"> الرجوع للحق خير من التمادي في الباطل</label>
+<label><input type="radio" name="q8" value="wrong"> يمنع التراجع مطلقًا</label>
+<label><input type="radio" name="q8" value="wrong"> يؤجل الحكم سنة</label>
+<label><input type="radio" name="q8" value="wrong"> يحكم مرة أخرى دون مراجعة</label>
+</div>
+
+<div class="question">
+<h3>9- ما المنهج عند غياب النص الصريح؟</h3>
+
+<label><input type="radio" name="q9" value="correct"> القياس والاجتهاد</label>
+<label><input type="radio" name="q9" value="wrong"> القرعة</label>
+<label><input type="radio" name="q9" value="wrong"> رأي الخصوم</label>
+<label><input type="radio" name="q9" value="wrong"> التوقف دائمًا</label>
+</div>
+
+<div class="question">
+<h3>10- من المستثنى من قبول شهادتهم؟</h3>
+
+<label><input type="radio" name="q10" value="correct"> المجلود في حد وشاهد الزور</label>
+<label><input type="radio" name="q10" value="wrong"> التاجر فقط</label>
+<label><input type="radio" name="q10" value="wrong"> المسافر فقط</label>
+<label><input type="radio" name="q10" value="wrong"> المزارع فقط</label>
+</div>
+
+<div class="question">
+<h3>11- لماذا خلت الرسالة من الخيال والمجاز؟</h3>
+
+<label><input type="radio" name="q11" value="correct"> لأنها وثيقة قانونية رسمية</label>
+<label><input type="radio" name="q11" value="wrong"> لأنها قصيدة شعرية</label>
+<label><input type="radio" name="q11" value="wrong"> لأنها رواية أدبية</label>
+<label><input type="radio" name="q11" value="wrong"> لأنها قصة خيالية</label>
+</div>
+
+<button type="button" id="submitBtn">عرض النتيجة</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+const submitBtn = document.getElementById("submitBtn");
+const result = document.getElementById("result");
+
+submitBtn.addEventListener("click", () => {
+
+    const totalQuestions = 11;
+    let score = 0;
+
+    for(let i = 1; i <= totalQuestions; i++){
+
+        const answer = document.querySelector(
+            `input[name="q${i}"]:checked`
+        );
+
+        if(answer && answer.value === "correct"){
+            score++;
+        }
+    }
+
+    const percentage = Math.round(
+        (score / totalQuestions) * 100
+    );
+
+    let message = "";
+
+    if(score >= 9){
+        message = "ممتاز 🌟";
+        result.className = "success";
+    }
+    else if(score >= 6){
+        message = "جيد جدًا ✅";
+        result.className = "success";
+    }
+    else{
+        message = "تحتاج إلى مراجعة المادة 📚";
+        result.className = "fail";
+    }
+
+    result.innerHTML = `
+        <p>${message}</p>
+        <p>درجتك: ${score} من ${totalQuestions}</p>
+        <p>${percentage}%</p>
+    `;
+
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+    });
+});
+</script>
+
+</body>
+</html>
